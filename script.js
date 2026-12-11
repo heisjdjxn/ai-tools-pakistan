@@ -6,8 +6,7 @@
 const CONFIG = {
   siteName: "AI Tools Pakistan",
   siteUrl: "https://heisjdjxn.github.io/ai-tools-pakistan/",                      // After publishing, put your URL here, e.g. "https://username.github.io/ai-tools-pakistan/"
-  contactEmail: "hello@husnainshafiq.1st@gmail.com",// CHANGE THIS to your real address
-  newsletterEndpoint: ""            // Paste a form-backend URL (e.g. Formspree) to make the newsletter work. Empty = not connected.
+  contactEmail:"husnainshafiq.1st@gmail.com",            // Paste a form-backend URL (e.g. Formspree) to make the newsletter work. Empty = not connected.
 };
 
 /* ---------- 2. DATA ---------- */
